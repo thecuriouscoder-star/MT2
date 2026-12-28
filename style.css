@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    border: 1px solid #ccc;
+    min-height: 350px;
+}
+
+header {
+    background-color: #4b3025;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 15px;
+}
+
+.book-card {
+    background-color: #fce6df;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    text-align: center;
+    overflow: hidden;
+}
+
+.book-card h3 {
+    padding: 20px 10px;
+    font-size: 16px;
+    background-color: #fce6df;
+}
+
+.book-card p {
+    background-color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* Tablet layout */
+@media screen and (max-width: 992px) {
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        background-color: teal;
+    }
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        background-color: #c2185b;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
